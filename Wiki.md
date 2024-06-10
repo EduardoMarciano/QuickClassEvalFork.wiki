@@ -12,3 +12,6 @@
 * Sistema de definição de senha.
 * Sistema de gerenciamento por departamento.
 * Redefinição de senha.
+## Política de Branchs:
+* main -> Código estável onde deve ser feito o MR depois do termino de uma Sprint.
+* Sprint Name -> Codigo estável onde deve ser feito o MR depois do termino de uma Feature e onde deve se puxar uma nova Branch para o desenvolvimeto da Feature.
