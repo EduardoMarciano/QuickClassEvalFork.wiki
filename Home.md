@@ -29,7 +29,7 @@
 ### Leonam Gomes:
 * Avaliações, Cadastro e Vizualização
 * Importar dados do SIGAA
-* Responder Formulário
+* Vizualização do formulário
 * Vizualização de formulários para responder
 * Vizualização de resultados dos formulários
 
