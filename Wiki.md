@@ -13,12 +13,12 @@
 * Sistema de gerenciamento por departamento.
 * Redefinição de senha.
 
-##Política de Branches
+## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
 * Sprint Name: Branch de código estável específica para cada Sprint. Após a conclusão de uma Feature, os MRs devem ser direcionados para esta branch. Novas branches de Feature devem ser criadas a partir desta branch.
 * Sprint Name-Feature: Branch individual para o desenvolvimento de uma funcionalidade específica, criada a partir da branch Sprint Name por cada desenvolvedor.
 
-Política de Commits
+## Política de Commits
 * feat: Desenvolvimento de uma nova funcionalidade.
 * fix: Correção de bugs.
 * docs: Alterações na documentação.
