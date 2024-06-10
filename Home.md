@@ -27,11 +27,10 @@
 * Visualização, criação e edição de templates.
 
 ### Leonam Gomes:
-* Avaliações, Cadastro e Vizualização
 * Importar dados do SIGAA
-* Vizualização do formulário
-* Vizualização de formulários para responder
-* Vizualização de resultados dos formulários
+* Vizualização do formulário (discentes)
+* Vizualização de formulários para responder (dicentes)
+* Vizualização de resultados dos formulários (docente)
 
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
