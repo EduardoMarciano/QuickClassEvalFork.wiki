@@ -15,3 +15,4 @@
 ## Política de Branchs:
 * main -> Código estável onde deve ser feito o MR depois do termino de uma Sprint.
 * Sprint Name -> Codigo estável onde deve ser feito o MR depois do termino de uma Feature e onde deve se puxar uma nova Branch para o desenvolvimeto da Feature.
+* Sprint Name-Feature -> Branch de cada desenvolvedor puxada a partir da Sprint Name para o desenvolvimento de uma funcionalidade. 
