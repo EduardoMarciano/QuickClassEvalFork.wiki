@@ -7,7 +7,7 @@
 * Scrum Master  - Eduardo Marciano.
 * Product Owner - Gabriel Felix.
 
-## Funcionalidades Desenvolvidas por Membro do Grupo:
+## Funcionalidades Desenvolvidas por Desenvolvedor:
 ### Eduardo Marciano de Melo Meneses:
 * Sistema de Login.
 * Cadastrar Usuários do Sistema.
