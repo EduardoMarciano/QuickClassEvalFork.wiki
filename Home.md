@@ -2,10 +2,12 @@
 * Gabriel Felix de Lima - 211010332.
 * Leonam C. S. Gomes - 190043318.
 * Eduardo Marciano de Melo Meneses - 211055227.
+* Victor Fontes Cavalcante - 221035569
 
 ## Cargos:
 * Scrum Master  - Eduardo Marciano.
 * Product Owner - Gabriel Felix.
+* Developer - Victor Fontes
 
 ## Funcionalidades Desenvolvidas por Desenvolvedor:
 ### Eduardo Marciano de Melo Meneses:
@@ -16,9 +18,12 @@
 * Redefinição de senha.
 
 ### Gabriel Felix:
-* atualização dados do SIGAA (mudanças)
-* baixar CSV resultados
-* criação de formulário (docentes e dicentes)
+* Atualização dados do SIGAA (mudanças)
+* Baixar CSV resultados
+* Criação de formulário (docentes e dicentes)
+
+### Victor Fontes:
+* Visualização, criação e edição de templates.
 
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
