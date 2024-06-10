@@ -1,6 +1,6 @@
 ## Desenvolvedores do Projeto:
 * Gabriel Felix de Lima - 211010332.
-* Leonam C. S. Gomes - 190043318.
+* Leonam C. Silva Gomes - 190043318.
 * Eduardo Marciano de Melo Meneses - 211055227.
 * Victor Fontes Cavalcante - 221035569
 
@@ -8,6 +8,7 @@
 * Scrum Master  - Eduardo Marciano.
 * Product Owner - Gabriel Felix.
 * Developer - Victor Fontes
+* Developer - Leonam Gomes
 
 ## Funcionalidades Desenvolvidas por Desenvolvedor:
 ### Eduardo Marciano de Melo Meneses:
@@ -24,6 +25,13 @@
 
 ### Victor Fontes:
 * Visualização, criação e edição de templates.
+
+### Leonam Gomes:
+* Avaliações, Cadastro e Vizualização
+* Importar dados do SIGAA
+* Responder Formulário
+* Vizualização de formulários para responder
+* Vizualização de resultados dos formulários
 
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
