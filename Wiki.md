@@ -5,7 +5,6 @@
 ## Cargos:
 * Scrum Master  - Eduardo Marciano.
 * Product Owner - Gabriel Felix.
-
 ## Funcionalidades Desenvolvidas por Membro do Grupo:
 ### Eduardo Marciano de Melo Meneses:
 * Sistema de Login.
@@ -13,13 +12,19 @@
 * Sistema de definição de senha.
 * Sistema de gerenciamento por departamento.
 * Redefinição de senha.
-### Gabriel Felix:
-* atualização dados do SIGAA (mudanças)
-* baixar CSV resultados
-* criação de formulário (docentes e dicentes)
 
+##Política de Branches
+* main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
+* Sprint Name: Branch de código estável específica para cada Sprint. Após a conclusão de uma Feature, os MRs devem ser direcionados para esta branch. Novas branches de Feature devem ser criadas a partir desta branch.
+* Sprint Name-Feature: Branch individual para o desenvolvimento de uma funcionalidade específica, criada a partir da branch Sprint Name por cada desenvolvedor.
 
-## Política de Branchs:
-* main -> Código estável onde deve ser feito o MR depois do termino de uma Sprint.
-* Sprint Name -> Codigo estável onde deve ser feito o MR depois do termino de uma Feature e onde deve se puxar uma nova Branch para o desenvolvimeto da Feature.
-* Sprint Name-Feature -> Branch de cada desenvolvedor puxada a partir da Sprint Name para o desenvolvimento de uma funcionalidade. 
+Política de Commits
+* feat: Desenvolvimento de uma nova funcionalidade.
+* fix: Correção de bugs.
+* docs: Alterações na documentação.
+* style: Alterações que não afetam o significado do código (espaços em branco, formatação, etc.).
+* refactor: Mudanças de código que não corrigem bugs nem adicionam funcionalidades.
+* perf: Alterações que melhoram o desempenho.
+* test: Adição ou correção de testes.
+* chore: Mudanças na configuração do build ou ferramentas auxiliares e bibliotecas.
+* ci: Alterações em arquivos de configuração e scripts de CI (integração contínua).
