@@ -28,9 +28,9 @@
 
 ### Leonam Gomes:
 * Importar dados do SIGAA
-* Vizualização do formulário (discentes)
-* Vizualização de formulários para responder (dicentes)
-* Vizualização de resultados dos formulários (docente)
+* Vizualização do formulário
+* Vizualização de formulários para responder
+* Vizualização de resultados dos formulários
 
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
