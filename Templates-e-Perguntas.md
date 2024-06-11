@@ -8,8 +8,8 @@ Eu removi os tipos de perguntas que eu achei muito complexos de implementar, des
 * Todos os blocos têm um título ou label
 
 ## Tipos de blocos
-### Descrição
-* somente texto, sem input
+### Descrição (padrão)
+* somente texto, Sem input
 
 ### Resposta curta
 * Campo de texto
