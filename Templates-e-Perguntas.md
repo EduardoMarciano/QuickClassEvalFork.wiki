@@ -48,7 +48,7 @@ Eu removi os tipos de perguntas que eu achei muito complexos de implementar, des
 * Padrão 1-10, mas a escala é customizável.
 
 ### Data
-![image](https://github.com/EduardoMarciano/QuickClassEvalFork/assets/89144990/6f47cf0a-7945-4a3c-909c-19c25219d040)
+![image](https://github.com/EduardoMarciano/QuickClassEvalFork/assets/89144990/52e032b1-6f10-4cf7-9b0a-4e1192483a01)
 * Três campos textuais
 * Filtra números e data válida
 
