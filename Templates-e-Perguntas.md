@@ -32,7 +32,7 @@ Eu removi os tipos de perguntas que eu achei muito complexos de implementar, des
 * Ordem aleatória
 
 ### Checkbox
-![image](https://github.com/EduardoMarciano/QuickClassEvalFork/assets/89144990/5172a2cd-029d-47e8-9161-2ce71b2c6a29)
+![image](https://github.com/EduardoMarciano/QuickClassEvalFork/assets/89144990/2d7132fa-a0d5-432a-aa99-dae2902b5d8a)
 * Número limitado de escolhas
 * Pode escolher mais de uma
 * Pode definir limite mínimo de escolhas (e.g. o usuário deve escolher duas opções)
