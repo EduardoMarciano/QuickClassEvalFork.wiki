@@ -5,7 +5,7 @@ Eu removi os tipos de perguntas que eu achei muito complexos de implementar, des
 
 ## Básico
 * Google Forms é estruturado em blocos
-* Todos os blocos têm um título ou label
+* Todos os blocos têm um título/label e uma descrição.
 
 ## Tipos de blocos
 ### Descrição (padrão)
