@@ -1,6 +1,7 @@
 ## Datas das Reuniões da Equipe
-### 20/05/2024 - Reunião Inicial.
-### 31/05/2024 - Definição das Tarefas.
-### 04/06/2024 - Medição e Atribuição das Tarefas.
-### 10/06/2024 - Acompanhamento das Tarefas.
-### 17/06/2024 - Acompanhamento das Tarefas.
+    20/05/2024 - Reunião Inicial.
+    31/05/2024 - Definição das Tarefas.
+    04/06/2024 - Medição e Atribuição das Tarefas.
+    10/06/2024 - Acompanhamento das Tarefas.
+    17/06/2024 - Acompanhamento das Tarefas.
+    19/06/2024 - Alinhamento de Progessor e Integração.
