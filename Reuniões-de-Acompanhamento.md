@@ -1,4 +1,4 @@
-## Datas das Reuniões:
+## Datas e Tópicos:
     20/05/2024 - Reunião Inicial.
     31/05/2024 - Definição das Tarefas.
     04/06/2024 - Medição e Atribuição das Tarefas.
