@@ -20,11 +20,11 @@
 
 ### Gabriel Felix:
 * Atualização dados do SIGAA (mudanças)
-* Baixar CSV resultados
 * Criação de formulário (docentes e dicentes)
 
 ### Victor Fontes:
 * Visualização, criação e edição de templates.
+* Baixar CSV resultados
 
 ### Leonam Gomes:
 * Importar dados do SIGAA
