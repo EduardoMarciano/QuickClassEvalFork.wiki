@@ -19,8 +19,10 @@
 * Redefinição de senha.
 
 ### Gabriel Felix:
-* Atualização dados do SIGAA (mudanças)
-* Criação de formulário (docentes e dicentes)
+* Modelos para templates, formulários, perguntas, respostas, semestre
+* Criação de novos formulários e envio para disciplinas/alunos
+* Responder formulários
+* Visualizar formulários preenchidos e templates
 
 ### Victor Fontes:
 * Visualização, criação e edição de templates.
