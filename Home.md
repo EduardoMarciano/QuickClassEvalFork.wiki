@@ -17,6 +17,9 @@
 * Sistema de definição de senha.
 * Sistema de gerenciamento por departamento.
 * Redefinição de senha.
+* Importar dados do SIGAA
+* Vizualização do formulário
+* Vizualização de formulários para responder
 
 ### Gabriel Felix:
 * Modelo atual (ver PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39)) para templates, formulários, perguntas, respostas, semestre
@@ -28,12 +31,10 @@
 ### Victor Fontes:
 * Implementação original de templates e perguntas: Visualização, criação e edição
 * Baixar resultados em CSV
+* Vizualização de resultados dos formulários
 
 ### Leonam Gomes:
-* Importar dados do SIGAA
-* Vizualização do formulário
-* Vizualização de formulários para responder
-* Vizualização de resultados dos formulários
+
 
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
