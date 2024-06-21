@@ -6,3 +6,4 @@
 *   17/06/2024 - Acompanhamento das Tarefas.
 *   19/06/2024 - Alinhamento de Progessor e Integração.
 *   20/06/2024 - Alinhamento sobre disciplinas (importação) e output em CSV.
+*   21/06/2024 - Reunião de Entrega.
