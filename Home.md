@@ -19,14 +19,15 @@
 * Redefinição de senha.
 
 ### Gabriel Felix:
-* Modelos para templates, formulários, perguntas, respostas, semestre
-* Criação de novos formulários e envio para disciplinas/alunos
+* Modelo atual (ver PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39)) para templates, formulários, perguntas, respostas, semestre
+* Criação de novos formulários e envio para disciplinas
 * Responder formulários
-* Visualizar formulários preenchidos e templates
+* Visualizar formulários preenchidos
+* Visualizar templates
 
 ### Victor Fontes:
-* Visualização, criação e edição de templates.
-* Baixar CSV resultados
+* Implementação original de templates e perguntas: Visualização, criação e edição
+* Baixar resultados em CSV
 
 ### Leonam Gomes:
 * Importar dados do SIGAA
