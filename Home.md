@@ -22,13 +22,11 @@
 * Vizualização de formulários para responder
 
 ### Gabriel Felix:
-* Modelo atual (ver PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39)) para templates, formulários, perguntas, respostas, semestre
-* Criação de novos formulários e envio para disciplinas
+* Visualizar templates
 * Responder formulários
 * Visualizar formulários preenchidos
-* Visualizar templates
-* Implementação original de templates e perguntas: Visualização, criação e edição
-
+* Criação de novos formulários e envio para disciplinas
+* Implementação original de templates e perguntas: Visualização, criação e edição PR [#39]
 ### Victor Fontes:
 * Baixar resultados em CSV
 * Vizualização de resultados dos formulários
