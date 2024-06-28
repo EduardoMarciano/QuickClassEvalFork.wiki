@@ -27,9 +27,9 @@
 * Responder formulários
 * Visualizar formulários preenchidos
 * Visualizar templates
+* Implementação original de templates e perguntas: Visualização, criação e edição
 
 ### Victor Fontes:
-* Implementação original de templates e perguntas: Visualização, criação e edição
 * Baixar resultados em CSV
 * Vizualização de resultados dos formulários
 
