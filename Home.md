@@ -11,15 +11,18 @@
 * Developer - Leonam Gomes
 
 ## Funcionalidades Desenvolvidas por Desenvolvedor:
+
 ### Eduardo Marciano de Melo Meneses:
 * Sistema de Login.
-* Cadastrar Usuários do Sistema.
-* Sistema de definição de senha.
-* Sistema de gerenciamento por departamento.
-* Redefinição de senha.
-* Importar dados do SIGAA
-* Vizualização do formulário
-* Vizualização de formulários para responder
+* Importação de Dados.
+* Sistema de Cadastro.
+* Atualização de Dados.
+* Redefinição de Senha.
+* Vizualização de Turmas.
+* Sistema de Autenticação.
+* Vizualização de Formulários.
+* Sistema de Autenticação de Gerencia.
+* Diferenciação de Visualização por Cargo.
 
 ### Gabriel Felix:
 * Visualizar templates
