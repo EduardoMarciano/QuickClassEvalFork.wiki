@@ -14,8 +14,8 @@
 
 ### Eduardo Marciano de Melo Meneses:
 * Sistema de Login.
-* Importação de Dados.
 * Sistema de Cadastro.
+* Importação de Dados.
 * Atualização de Dados.
 * Redefinição de Senha.
 * Vizualização de Turmas.
