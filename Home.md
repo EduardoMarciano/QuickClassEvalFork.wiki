@@ -13,16 +13,16 @@
 ## Funcionalidades Desenvolvidas por Desenvolvedor:
 
 ### Eduardo Marciano de Melo Meneses:
-* Sistema de Login.
-* Sistema de Cadastro.
-* Importação de Dados.
-* Atualização de Dados.
-* Redefinição de Senha.
-* Vizualização de Turmas.
-* Sistema de Autenticação.
-* Vizualização de Formulários.
-* Sistema de Autenticação de Gerencia.
-* Diferenciação de Visualização por Cargo.
+* Sistema de Login
+* Sistema de Cadastro
+* Importação de Dados
+* Atualização de Dados
+* Redefinição de Senha
+* Vizualização de Turmas
+* Sistema de Autenticação
+* Vizualização de Formulários
+* Sistema de Autenticação de Gerencia
+* Diferenciação de Visualização por Cargo
 
 ### Gabriel Felix:
 * Visualizar templates
@@ -30,6 +30,7 @@
 * Visualizar formulários preenchidos
 * Criação de novos formulários e envio para disciplinas
 * Implementação original de templates e perguntas: Visualização, criação e edição PR [#39]
+
 ### Victor Fontes:
 * Baixar resultados em CSV
 * Vizualização de resultados dos formulários
