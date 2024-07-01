@@ -5,8 +5,8 @@
 * Victor Fontes Cavalcante - 221035569
 
 ## Cargos:
-* Scrum Master  - Eduardo Marciano.
-* Product Owner - Gabriel Felix.
+* Scrum Master - Eduardo Marciano
+* Product Owner - Gabriel Felix
 * Developer - Victor Fontes
 * Developer - Leonam Gomes
 
@@ -29,7 +29,9 @@
 * Responder formulários
 * Visualizar formulários preenchidos
 * Criação de novos formulários e envio para disciplinas
-* Implementação original de templates e perguntas: Visualização, criação e edição PR [#39]
+* Modelagem do banco para templates, formulários, perguntas, respostas e semestres (PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39))
+* Criação de templates (e perguntas) novas
+* Remoção de templates
 
 ### Victor Fontes:
 * Baixar resultados em CSV
