@@ -28,9 +28,13 @@
 * Remoção de templates
 * Visualizar templates
 * Responder formulários
+
 * Visualizar formulários preenchidos
 * Criação de templates (e perguntas) novas
+* Refatoração do Épico: View de Gerenciamento
 * Criação de novos formulários e envio para disciplinas
+* Criação dos Testes Unitários e Funcionais do Épico: View de Gerenciamento
+* Criação dos Testes de Integração e de Aceitação do Épico: View de Gerenciamento
 * Modelagem do banco para templates, formulários, perguntas, respostas e semestres (PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39))
 
 
