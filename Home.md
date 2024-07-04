@@ -26,8 +26,8 @@
 
 ### Gabriel Felix:
 * Visualizar templates
-* Remoção de templates
 * Responder formulários
+* Remoção de templates
 * Visualizar formulários preenchidos
 * Criação de templates (e perguntas) novas
 * Refatoração do Épico: View de Gerenciamento
