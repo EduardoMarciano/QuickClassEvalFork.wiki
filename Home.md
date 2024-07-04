@@ -25,10 +25,9 @@
 * Diferenciação de Visualização por Cargo
 
 ### Gabriel Felix:
-* Remoção de templates
 * Visualizar templates
+* Remoção de templates
 * Responder formulários
-
 * Visualizar formulários preenchidos
 * Criação de templates (e perguntas) novas
 * Refatoração do Épico: View de Gerenciamento
