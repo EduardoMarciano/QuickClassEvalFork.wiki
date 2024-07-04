@@ -23,6 +23,9 @@
 * Vizualização de Formulários
 * Sistema de Autenticação de Gerencia
 * Diferenciação de Visualização por Cargo
+* Refatoração do Épico: Autenticação, Login e Cadastro
+* Criação dos Testes Unitários e Funcionais do Épico: Autenticação, Login e Cadastro
+* Criação dos Testes de Integração e de Aceitação do Épico: Autenticação, Login e Cadastro
 
 ### Gabriel Felix:
 * Visualizar templates
