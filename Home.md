@@ -25,7 +25,7 @@
 * Diferenciação de Visualização por Cargo
 * Refatoração do Épico: Autenticação, Login e Cadastro
 * Criação dos Testes Unitários e Funcionais do Épico: Autenticação, Login e Cadastro
-* Criação dos Testes de Integração e de Aceitação do Épico: Autenticação, Login e Cadastro
+* Refatoração dos Testes de Integração e de Aceitação do Épico: Autenticação, Login e Cadastro
 
 ### Gabriel Felix:
 * Visualizar templates
@@ -37,6 +37,7 @@
 * Criação de novos formulários e envio para disciplinas
 * Criação dos Testes Unitários e Funcionais do Épico: View de Gerenciamento
 * Criação dos Testes de Integração e de Aceitação do Épico: View de Gerenciamento
+* Criação dos Testes de Integração e de Aceitação do Épico: Autenticação, Login e Cadastro
 * Modelagem do banco para templates, formulários, perguntas, respostas e semestres (PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39))
 
 
