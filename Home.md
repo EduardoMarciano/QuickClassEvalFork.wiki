@@ -36,6 +36,10 @@
 ### Victor Fontes:
 * Baixar resultados em CSV
 * Vizualização de resultados dos formulários
+* Refatoração do Épico: Fluxo de Gerenciamento
+* Criação dos Testes Unitários e Funcionais do Épico: Fluxo de Gerenciamento
+* Criação dos Testes de Integração e de Aceitação do Épico: Fluxo de Gerenciamento
+
 
 ### Leonam Gomes:
 
