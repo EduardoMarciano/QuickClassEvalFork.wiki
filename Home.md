@@ -25,13 +25,14 @@
 * Diferenciação de Visualização por Cargo
 
 ### Gabriel Felix:
+* Remoção de templates
 * Visualizar templates
 * Responder formulários
 * Visualizar formulários preenchidos
+* Criação de templates (e perguntas) novas
 * Criação de novos formulários e envio para disciplinas
 * Modelagem do banco para templates, formulários, perguntas, respostas e semestres (PR [#39](https://github.com/EduardoMarciano/QuickClassEvalFork/pull/39))
-* Criação de templates (e perguntas) novas
-* Remoção de templates
+
 
 ### Victor Fontes:
 * Baixar resultados em CSV
