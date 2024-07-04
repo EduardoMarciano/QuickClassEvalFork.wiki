@@ -46,7 +46,9 @@
 
 
 ### Leonam Gomes:
-
+* Refatoração do Épico:  Avaliações, Cadastro e Visualização
+* Criação dos Testes Unitários e Funcionais do Épico:  Avaliações, Cadastro e Visualização
+* Criação dos Testes de Integração e de Aceitação do Épico:  Avaliações, Cadastro e Visualização
 
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
