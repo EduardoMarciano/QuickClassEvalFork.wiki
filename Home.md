@@ -49,11 +49,12 @@
 * Criação dos Testes de Integração e de Aceitação do Épico: Fluxo de Gerenciamento
 
 
+
 ### Leonam Gomes:
 * Refatoração do Épico:  Avaliações, Cadastro e Visualização
 * Criação dos Testes Unitários e Funcionais do Épico:  Avaliações, Cadastro e Visualização
 * Criação dos Testes de Integração e de Aceitação do Épico:  Avaliações, Cadastro e Visualização
-
+* Criação dos Testes de Integração e de Aceitação do Épico: Autenticação, Login e Cadastro
 ## Política de Branches
 * main: Branch de código estável. Todos os MRs (Merge Requests) devem ser direcionados para esta branch ao término de cada Sprint.
 * Sprint Name: Branch de código estável específica para cada Sprint. Após a conclusão de uma Feature, os MRs devem ser direcionados para esta branch. Novas branches de Feature devem ser criadas a partir desta branch.
