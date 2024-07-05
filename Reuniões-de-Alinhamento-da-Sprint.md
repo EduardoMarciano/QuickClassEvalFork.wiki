@@ -9,3 +9,4 @@
 *   21/06/2024 - Reunião de Entrega.
 *   28/06/2024 - Definição, Medição e Atribuição das Tarefas.
 *   04/07/2024 - Alinhamento dos Testes e Refatoração.
+*   05/07/2024 - Reunião de Entrega da Sprint-3.
